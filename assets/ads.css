@@ -200,9 +200,9 @@ h1,h2,h3,.pain-close,.author .lead,.pillar h3{background:linear-gradient(180deg,
 .t strong{font-size:22px}
 .t-head span{font-size:15px}
 .t blockquote{font-size:21px;line-height:1.5}
-.t-aporte{font-size:21px;line-height:1.5}
+.t-aporte{font-size:19px;line-height:1.5;font-style:normal;border-top:1px solid var(--gold-2);padding-top:12px}
 .t-inter{padding:36px 0}
-@media(min-width:720px){.t{flex-basis:calc((100% - 16px)/2);padding:28px 24px}.t-head img{width:130px;height:130px}.t strong{font-size:20px}.t blockquote,.t-aporte{font-size:18px}}
+@media(min-width:720px){.t{flex-basis:calc((100% - 16px)/2);padding:28px 24px}.t-head img{width:130px;height:130px}.t strong{font-size:20px}.t blockquote{font-size:18px}.t-aporte{font-size:16px}}
 
 .pain-band .card{padding:30px 26px}.pain-band .card p{font-size:21px;line-height:1.5}
 .tools-p .tools-item{margin-top:8px}.tools-p .tools-item::before{content:"•";color:var(--gold-1);margin-right:10px}
