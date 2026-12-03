@@ -1,0 +1,18 @@
+name: Precios en dolares
+on:
+  schedule:
+    - cron: "0 13 * * *"   # 10:00 hora argentina
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  precios:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/scripts/actualizar_precios.py
+        env:
+          SYSTEME_API_KEY: ${{ secrets.SYSTEME_API_KEY }}
+      - run: |
+          git config user.name "precios-bot"; git config user.email "precios-bot@users.noreply.github.com"
+          git add precios.json && (git diff --cached --quiet || git commit -m "Precios del dia" && git push)
