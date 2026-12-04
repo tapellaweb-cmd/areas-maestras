@@ -500,5 +500,17 @@ function suena(v){return !v.muted&&!v.paused&&v.volume>0}
 [[a,b],[b,a]].forEach(function(par){var x=par[0],y=par[1];
  ['play','volumechange'].forEach(function(ev){x.addEventListener(ev,function(){if(suena(x)&&!y.paused)y.pause();});});});
 })();</script>
+<script>/* Los navegadores no dejan arrancar con sonido en la primera visita. Apenas la persona toca, hace clic o aprieta una tecla,
+   el video que esta a la vista (y esta mudo) pasa a sonar. El scroll solo no cuenta como gesto para el navegador. */
+(function(){var intro=document.getElementById('introVideo'),tv=document.getElementById('tvVideo');
+function visible(v){var r=v.getBoundingClientRect(),h=window.innerHeight;return r.bottom>0&&r.top<h&&(Math.min(r.bottom,h)-Math.max(r.top,0))>=Math.min(r.height,h)*.35;}
+function activar(v,btnId,evento){if(!v||!v.muted||!visible(v))return false;
+ v.muted=false;v.controls=true;var q=v.play();if(q&&q.catch)q.catch(function(){v.muted=true;});
+ var b=document.getElementById(btnId);if(b)b.classList.add('off');if(typeof fbq==='function')fbq('trackCustom',evento);return true;}
+function alGesto(){var a=activar(intro,'vSound','VideoIntroSonido');if(!a)activar(tv,'tvSound','VideoTestimoniosSonido');}
+var hecho=false;function una(e){if(hecho)return;hecho=true;['click','keydown','touchend'].forEach(function(ev){document.removeEventListener(ev,una,true);});
+ alGesto();}   /* en el mismo gesto (iPhone lo exige) */
+['click','keydown','touchend'].forEach(function(ev){document.addEventListener(ev,una,true);});
+})();</script>
 </body>
 </html>
