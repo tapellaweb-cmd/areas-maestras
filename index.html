@@ -190,6 +190,7 @@ src="https://www.facebook.com/tr?id=4065911757006473&ev=PageView&noscript=1"
 <style>/* la seccion del video de testimonios usa el mismo fondo claro que las demas secciones de testimonios (antes quedaba azul oscuro al quitarle las tarjetas) */section.tst:has(.tvwrap){background:#DCE7F5!important;--text:#0F2340;--text-dim:#4A5B78;--gold-1:#8A6420;--gold-2:#8A6420;--gold-3:#8A6420;--line:rgba(15,35,64,.2);color:#0F2340}</style>
 <style>.gracias{margin:0;padding:34px 16px 46px;text-align:center;font-family:"Playfair Display",Georgia,serif;color:#8A6420}.gracias strong{display:block;font-style:italic;font-weight:600;font-size:clamp(24px,5vw,32px);letter-spacing:.01em}.gracias span{display:block;margin-top:10px;font-style:normal;font-weight:400;font-size:clamp(16px,3.6vw,19px);color:#4A5B78;font-family:Inter,sans-serif}</style>
 <style>.mini-sub{margin:-22px 0 12px;text-align:center;font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:700;font-size:clamp(16px,3.6vw,19px);color:#0F2340;letter-spacing:.02em;opacity:1}</style>
+<style>@media(max-width:640px){.tvframe{width:min(86vw,340px)!important;aspect-ratio:9/16!important;border-radius:22px!important}.tvsound{top:93%!important}}</style>
 </head>
 <body>
 
@@ -222,7 +223,13 @@ src="https://www.facebook.com/tr?id=4065911757006473&ev=PageView&noscript=1"
   <div class="container">
     <span class="eyebrow center">Testimonios</span>
     <h2 class="center">Almas Nobles que lograron transformarse</h2>
-    <div class="tvwrap"><div class="tvframe"><video id="tvVideo" src="assets/video/testimonios_web_h.mp4" poster="assets/video/testimonios_poster_h.jpg" muted playsinline loop preload="metadata"></video><button type="button" class="tvsound" id="tvSound" style="visibility:hidden" aria-label="Activar sonido">▶ Tocá para escuchar</button></div></div>
+    <div class="tvwrap"><div class="tvframe"><video id="tvVideo" data-h="assets/video/testimonios_web_h.mp4" data-v="assets/video/testimonios_web_v.mp4" data-ph="assets/video/testimonios_poster_h.jpg" data-pv="assets/video/testimonios_poster_v.jpg" muted playsinline loop preload="metadata"></video><script>/* celular parado: video vertical; compu/tablet ancha: video horizontal. Se elige al cargar y se vuelve a elegir si cambia el ancho de la ventana (sin perder el punto en que iba). */
+(function(){var v=document.getElementById("tvVideo");if(!v||!window.matchMedia)return;var mq=window.matchMedia("(max-width:640px)");
+function aplicar(){var cel=mq.matches,src=cel?v.dataset.v:v.dataset.h;if(v.getAttribute("src")===src)return;
+ var primera=!v.getAttribute("src"),t=v.currentTime||0,seguia=!v.paused&&!primera;
+ v.poster=cel?v.dataset.pv:v.dataset.ph;v.src=src;
+ if(!primera){var f=function(){v.removeEventListener("loadedmetadata",f);try{if(t>0&&isFinite(v.duration))v.currentTime=Math.min(t,v.duration-0.5);}catch(e){}if(seguia)v.play().catch(function(){});};v.addEventListener("loadedmetadata",f);}}
+aplicar();if(mq.addEventListener)mq.addEventListener("change",aplicar);else if(mq.addListener)mq.addListener(aplicar);})();</script><button type="button" class="tvsound" id="tvSound" style="visibility:hidden" aria-label="Activar sonido">▶ Tocá para escuchar</button></div></div>
     
   </div>
 </section>
