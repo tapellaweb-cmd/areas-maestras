@@ -171,7 +171,24 @@ src="https://www.facebook.com/tr?id=4065911757006473&ev=PageView&noscript=1"
 .t-ttl2{font-family:'Playfair Display',serif!important;font-size:clamp(29px,5.6vw,42px)!important;font-weight:400!important;line-height:1.15!important;color:#0F2340!important;-webkit-text-fill-color:#0F2340!important;background:none!important;text-align:center!important;text-wrap:balance}
 .t-ttl2.t-ttl3{font-size:20px!important}.t-ttl2.t-ttl4{font-size:clamp(25px,4.83vw,35px)!important}.pain-band .pain-close{max-width:none!important}
 .tools-ask-wrap{max-width:none!important}.tools-box .tools-p{max-width:none!important}
-</style></head>
+</style><style id="borrador-promesa">
+.promesa{font-family:'Playfair Display',serif!important;font-weight:700!important;font-size:clamp(16px,4.5vw,22px)!important;line-height:1.3!important;color:#8A6420!important;-webkit-text-fill-color:#8A6420!important;font-style:italic!important;text-align:center!important;margin:14px 0 8px!important;text-wrap:balance}
+.prox{font-family:Inter,sans-serif!important;font-size:16px!important;font-weight:600!important;color:#8A6420!important;-webkit-text-fill-color:#8A6420!important;text-align:center!important;margin:12px 0 0!important}
+.vsound{top:50%!important;font-size:18px!important;padding:16px 24px!important;animation:vp2 1.8s ease-in-out infinite!important}
+@keyframes vp2{50%{transform:translate(-50%,-50%) scale(1.06)}}
+.vsound{transform:translate(-50%,-50%)!important}
+.vsound.off{display:none!important}
+.notar .t-sub{margin:0 0 6px!important}
+</style>
+<style id="borrador-testimonios">
+.tvwrap{display:flex;justify-content:center;margin:22px 0 26px}
+.tvframe{position:relative;width:min(94vw,780px);aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#F3F2EF;border:2px solid var(--gold-2);box-shadow:0 18px 44px rgba(0,0,0,.25)}
+.tvframe video{width:100%;height:100%;object-fit:cover;display:block}
+.tvsound{position:absolute;left:50%;top:86%;transform:translate(-50%,-50%);z-index:2;border:0;cursor:pointer;background:var(--gold-2);color:#0b0f18;font:800 16px/1 Inter,sans-serif;padding:14px 20px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.35);white-space:nowrap}
+.tvsound.off{display:none}
+</style>
+<style>/* la seccion del video de testimonios usa el mismo fondo claro que las demas secciones de testimonios (antes quedaba azul oscuro al quitarle las tarjetas) */section.tst:has(.tvwrap){background:#DCE7F5!important;--text:#0F2340;--text-dim:#4A5B78;--gold-1:#8A6420;--gold-2:#8A6420;--gold-3:#8A6420;--line:rgba(15,35,64,.2);color:#0F2340}</style>
+</head>
 <body>
 
 
@@ -180,23 +197,45 @@ src="https://www.facebook.com/tr?id=4065911757006473&ev=PageView&noscript=1"
     <a href="#" class="brand">Áreas Maestras</a>
   </nav>
   <div class="container hero-grid">
-    <div class="hero-head"><h1 class="hero-main"><span style="color:#0F2340!important;-webkit-text-fill-color:#0F2340!important;background:none!important">Cambiá tu vida</span></h1><p class="hero-sub" style="font-size:clamp(28px,8vw,44px)!important;color:#8A6420!important;-webkit-text-fill-color:#8A6420!important">Mentoría</p></div>
+    <div class="hero-head"><h1 class="hero-main"><span style="color:#0F2340!important;-webkit-text-fill-color:#0F2340!important;background:none!important">Cambiá tu vida</span></h1><p class="hero-sub" style="font-size:clamp(28px,8vw,44px)!important;color:#8A6420!important;-webkit-text-fill-color:#8A6420!important">Mentoría</p>
+      <p class="promesa">En 3 meses no vas a ser el mismo.<br>En 1 año, una persona nueva.<br>Cientos de almas nobles transformadas hablan de ello.</p></div>
     <div class="hero-video">
       <div class="vframe">
-        <video id="introVideo" src="assets/video/intro-vida.mp4" poster="assets/video/poster-vida.jpg" muted autoplay playsinline loop preload="metadata"></video>
-        <button type="button" class="vsound" id="vSound" aria-label="Activar sonido" title="Activar sonido">🔇</button>
+        <video id="introVideo" src="assets/video/intro-vida.mp4" poster="assets/video/poster-vida.jpg" playsinline preload="auto"></video>
+        <button type="button" class="vsound" id="vSound" style="visibility:hidden" aria-label="Activar sonido" title="Activar sonido">▶ Tocá para escuchar</button>
       </div>
     </div>
     <div class="hero-text" style="text-align:center">
       <span class="eyebrow t-txt">Es para vos si estás dispuesto a cambiar tu vida, tu economía, tus vínculos y tu negocio.</span>
-      <div class="hero-title"></div>
+      <div class="hero-title"><p class="t-sub proxSesion" style="margin:10px 0 14px!important"></p></div>
       <a href="#comprar" class="btn btn-lg">Ver los valores de la mentoría →</a>
     </div>
     <div class="mockup mock-combo"><img src="assets/img/mentoria-mas-libros.webp" alt="Mentoría en vivo, más de regalo los libros Áreas Maestras y Cómo convertir tu experiencia en un negocio digital" width="1600" height="573"></div>
   </div>
 </header>
 
-<section class="txt escena"><div class="container" style="text-align:center"><div style="text-align:center;margin:26px 0 22px;color:#0F2340;font-family:Inter,sans-serif"><h2 class="center"><b style="font-weight:800;font-size:1.25em;display:inline-block">Yo también estuve ahí.</b></h2><div style="margin:0 0 18px"><p class="t-txt" style="margin:0 0 12px!important">Estuve coordinando mi gimnasio desde el 2000, pero con el tiempo empecé a desilusionarme y a desconectarme de mi pasión. Si bien seguí cambiando muchas vidas, me sentía drenado porque a la mayoría no le interesaba.</p><p class="t-txt" style="margin:0 0 12px!important">En el 2010 empecé con formaciones y prácticas de coaching y mentoría, conjuntamente con otras disciplinas espirituales, buscando respuestas.</p><p class="t-txt" style="margin:0 0 12px!important">Me llevó tiempo entender que el problema no estaba allí, sino en mí. Y eso me hizo dudar de seguir adelante.</p><p class="t-txt" style="margin:0 0 12px!important">A fines del 2020 decidí cerrar definitivamente el gimnasio y volcarme 100% a mis clientes de coaching y mentoría. Allí empecé a reconectar conmigo mismo nuevamente y todo empezó a fluir.</p><p class="t-txt" style="margin:0 0 12px!important">Fue un gran aprendizaje.</p></div><p class="t-txt gold">Con más de 20 años de experiencia,<br>cientos de almas nobles transformadas<br>y más de 21.000 euros invertidos en:</p><p class="t-txt" style="margin-top:12px!important">Certificaciones internacionales y formación con mentores internacionales:</p><div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:2px;margin:6px 0 12px"><span style="display:inline-block;border:1px solid #0F2340;border-radius:999px;padding:2px 10px;margin:3px;font-size:14px;font-weight:400;color:#0F2340;font-family:Inter,sans-serif">AACOP</span><span style="display:inline-block;border:1px solid #0F2340;border-radius:999px;padding:2px 10px;margin:3px;font-size:14px;font-weight:400;color:#0F2340;font-family:Inter,sans-serif">FICOP</span><span style="display:inline-block;border:1px solid #0F2340;border-radius:999px;padding:2px 10px;margin:3px;font-size:14px;font-weight:400;color:#0F2340;font-family:Inter,sans-serif">GCF</span><span style="display:inline-block;border:1px solid #0F2340;border-radius:999px;padding:2px 10px;margin:3px;font-size:14px;font-weight:400;color:#0F2340;font-family:Inter,sans-serif">ICF</span></div></div></div></section>
+<section class="txt escena"><div class="container" style="text-align:center"><div style="text-align:center;margin:26px 0 22px;color:#0F2340;font-family:Inter,sans-serif"><h2 class="center"><b style="font-weight:800;font-size:1.25em;display:inline-block">Yo también estuve ahí.</b></h2><div style="margin:0 0 18px"><p class="t-txt" style="margin:0 0 12px!important">Estuve coordinando mi gimnasio desde el 2000, pero con el tiempo empecé a desilusionarme y a desconectarme de mi pasión. Si bien seguí cambiando muchas vidas, me sentía drenado porque a la mayoría no le interesaba.</p><p class="t-txt" style="margin:0 0 12px!important">En el 2010 empecé con formaciones y prácticas de coaching y mentoría, conjuntamente con otras disciplinas espirituales, buscando respuestas.</p><p class="t-txt" style="margin:0 0 12px!important">Me llevó tiempo entender que el problema no estaba allí, sino en mí. Y eso me hizo dudar de seguir adelante.</p><p class="t-txt" style="margin:0 0 12px!important">A fines del 2020 decidí cerrar definitivamente el gimnasio y volcarme 100% a mis clientes de coaching y mentoría. Allí empecé a reconectar conmigo mismo nuevamente y todo empezó a fluir.</p><p class="t-txt" style="margin:0 0 12px!important">Fue un gran aprendizaje.</p></div><p class="t-sub">Con más de 20 años de experiencia, cientos de almas nobles transformadas y más de 21.000 euros invertidos en:</p><p class="t-txt" style="margin-top:12px!important">Certificaciones internacionales y formación con mentores internacionales:</p><div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:2px;margin:6px 0 12px"><span style="display:inline-block;border:1px solid #0F2340;border-radius:999px;padding:2px 10px;margin:3px;font-size:14px;font-weight:400;color:#0F2340;font-family:Inter,sans-serif">AACOP</span><span style="display:inline-block;border:1px solid #0F2340;border-radius:999px;padding:2px 10px;margin:3px;font-size:14px;font-weight:400;color:#0F2340;font-family:Inter,sans-serif">FICOP</span><span style="display:inline-block;border:1px solid #0F2340;border-radius:999px;padding:2px 10px;margin:3px;font-size:14px;font-weight:400;color:#0F2340;font-family:Inter,sans-serif">GCF</span><span style="display:inline-block;border:1px solid #0F2340;border-radius:999px;padding:2px 10px;margin:3px;font-size:14px;font-weight:400;color:#0F2340;font-family:Inter,sans-serif">ICF</span></div></div></div></section>
+
+<section class="t-inter tst">
+  <div class="container">
+    <span class="eyebrow center">Testimonios</span>
+    <h2 class="center">Almas Nobles que lograron transformarse</h2>
+    <div class="tvwrap"><div class="tvframe"><video id="tvVideo" src="assets/video/testimonios_web_h.mp4" poster="assets/video/testimonios_poster_h.jpg" muted playsinline loop preload="metadata"></video><button type="button" class="tvsound" id="tvSound" style="visibility:hidden" aria-label="Activar sonido">▶ Tocá para escuchar</button></div></div>
+    
+  </div>
+</section>
+
+<section class="pain-band txt">
+  <div class="container">
+    <h2 class="center"><b style="font-weight:800;font-size:1.25em;display:inline-block">¿Qué pasa los jueves a las 19?</b></h2>
+    <p class="t-sub" style="margin:10px 0 8px!important">Vos también podés realizarte</p>
+    <p class="pain-close t-txt">Ya no tenés que seguir sosteniendo lo que no resuena con vos: un trabajo que te desgasta, vínculos que te drenan, un negocio estancado, ingresos por debajo de lo que merecés.</p>
+    <div class="tools-box" style="margin-top:22px">
+    <p class="t-sub" style="margin:0 0 8px!important">En la mentoría en vivo:</p>
+    <div class="tools-p" style="margin-top:0!important"><p class="t-txt" style="margin:0 0 12px!important">Vos traés lo que te está pasando y yo te muestro qué debés soltar y cómo hacerlo para transformarte en otra persona, en una persona diferente. Que genera cosas diferentes.</p><p class="t-txt" style="margin:0 0 12px!important">Desde adentro, el problema no se ve.</p><p class="t-txt" style="margin:0 0 12px!important">Cuando lo ves, lo soltás y de ahí en adelante todo empieza a fluir.</p><p class="t-txt" style="margin:0 0 12px!important">Nuevas oportunidades, nuevas ideas, nuevas relaciones, nueva energía…</p></div>
+    </div>
+  </div>
+</section>
 
 <section class="t-inter tst">
   <div class="container">
@@ -213,51 +252,35 @@ src="https://www.facebook.com/tr?id=4065911757006473&ev=PageView&noscript=1"
       <figure class="t"><div class="t-head"><img src="assets/img/testimonios/javier-emp.webp" alt="Javier" width="240" height="240" loading="lazy"><div><strong>Javier</strong><span>Empresario gastronómico · Neuquén</span></div></div><blockquote>“Estoy muy entusiasmado con los avances. <span class="t-hl">Explorando nuevos roles, y caminando sin correr</span>.”</blockquote><p class="t-aporte">(Pudo enfrentar situaciones que lo bloqueaban y asumir nuevos roles y nuevas perspectivas, tanto en su vida personal como en su negocio.)</p></figure>
       <figure class="t"><div class="t-head"><img src="assets/img/testimonios/silvia-ccl.webp" alt="Silvia" width="240" height="240" loading="lazy"><div><strong>Silvia</strong><span>Fundadora y directora · centro cultural</span></div></div><blockquote>“Me ayudó mucho, no sólo en el negocio sino en la forma de ver las cosas. <span class="t-hl">En varios aspectos de mi vida me ayudó a cambiar</span>.”</blockquote><p class="t-aporte">(Trascendió sus miedos y construyó su centro cultural, que hoy está en funcionamiento.)</p></figure>
       <figure class="t"><div class="t-head"><img src="assets/img/testimonios/fernan-emp.webp" alt="Fernán" width="240" height="240" loading="lazy"><div><strong>Fernán</strong><span>Veterinaria, tambo y ganadería · Córdoba</span></div></div><blockquote>“He <span class="t-hl">tomado decisiones importantes</span>. Y aún tengo que seguir adelante con el proceso.”</blockquote><p class="t-aporte">(Trascendió miedos, bloqueos y situaciones difíciles con su familia, y también en sus situaciones de negocios.)</p></figure>
-      </div>
-      <button class="c-btn c-next" aria-label="Siguiente">›</button>
-    </div>
-    <p class="c-count"><span class="c-idx">1</span> / 8</p>
-  </div>
-</section>
-
-<section class="pain-band txt">
-  <div class="container">
-    <h2 class="center"><b style="font-weight:800;font-size:1.25em;display:inline-block">Vos también podés realizarte</b></h2>
-    <p class="pain-close t-txt">Ya no tenés que seguir sosteniendo lo que no resuena con vos: un trabajo que te desgasta, vínculos que te drenan, un negocio estancado, ingresos por debajo de lo que merecés.</p>
-  
-  </div>
-</section>
-
-<section class="t-inter tst">
-  <div class="container">
-    <span class="eyebrow center">Testimonios</span>
-    <h2 class="center">Almas Nobles que lograron transformarse</h2>
-    <div class="carousel">
-      <button class="c-btn c-prev" aria-label="Anterior">‹</button>
-      <div class="c-track">
       <figure class="t"><div class="t-head"><img src="assets/img/testimonios/marina.webp" alt="Marina" width="240" height="240" loading="lazy"><div><strong>Marina</strong><span>Terapeuta holística</span></div></div><blockquote>“Me llevo claridad. <span class="t-hl">Llegué desmantelada, me voy con entusiasmo</span>. Saneé mi economía y redireccioné mi emprendimiento.”</blockquote><p class="t-aporte">(Trascendió muchos conflictos de orden familiar, trascendió miedos y potenció sus aspectos tanto personales como profesionales y económicos.)</p></figure>
       <figure class="t"><div class="t-head"><img src="assets/img/testimonios/esteban-emp.webp" alt="Esteban" width="240" height="240" loading="lazy"><div><strong>Esteban</strong><span>Empresario textil · Buenos Aires</span></div></div><blockquote>“Me ayudó a <span class="t-hl">ver y reconocer dónde estaba mi problema</span>. Lo recomiendo para quien esté estancado y quiera progresar.”</blockquote><p class="t-aporte">(Pudo descubrir sus creencias y su conexión con su familia, que era lo que lo estaba bloqueando.)</p></figure>
-      <figure class="t"><div class="t-head"><img src="assets/img/testimonios/viviana.webp" alt="Viviana" width="240" height="240" loading="lazy"><div><strong>Viviana</strong><span>Sector estética</span></div></div><blockquote>“Estaba muy bloqueada con el dinero. <span class="t-hl">Me ayudó a entender y a amigarme con él</span>. No puedo creer lo aprendido. Abre la mente.”</blockquote><p class="t-aporte">(Trascendió creencias y miedos sobre el dinero y sobre su profesión.)</p></figure>
-      <figure class="t"><div class="t-head"><img src="assets/img/testimonios/claudio-emp.webp" alt="Claudio" width="240" height="240" loading="lazy"><div><strong>Claudio</strong><span>Industria avícola · San Rafael</span></div></div><blockquote>“He <span class="t-hl">avanzado un montón</span>, no me imaginaba salir de la operatividad. No me daba cuenta al estar sumergido ahí, y como siempre funcionó así.”</blockquote><p class="t-aporte">(Alcanzó nuevas perspectivas y una nueva mirada sobre su empresa y sus negocios, y sobre su forma de enfrentarlos.)</p></figure>
-      <figure class="t"><div class="t-head"><img src="assets/img/testimonios/federico.webp" alt="Federico" width="240" height="240" loading="lazy"><div><strong>Federico</strong><span>Músico</span></div></div><blockquote>“Mucho aprendizaje. Una de las mentorías en las que <span class="t-hl">más información y transformación obtuve</span>. Me gustaría seguir creciendo.”</blockquote><p class="t-aporte">(Pudo soltar una relación de pareja que no lo representaba y trascendió aspectos relacionados con la economía y el dinero.)</p></figure>
-      <figure class="t"><div class="t-head"><img src="assets/img/testimonios/gustavo.webp" alt="Gustavo" width="240" height="240" loading="lazy"><div><strong>Gustavo</strong><span>Sector gastronómico</span></div></div><blockquote>“Agradecido. Dando mis primeros pasos de emprendedor. Y <span class="t-hl">soltando mi perfeccionismo</span>. Gracias por todo.”</blockquote><p class="t-aporte">(Trascendió sus miedos e inició su proyecto de emprendimiento gastronómico.)</p></figure>
-      <figure class="t"><div class="t-head"><img src="assets/img/testimonios/antonio.webp" alt="Antonio" width="240" height="240" loading="lazy"><div><strong>Antonio</strong><span>Dueño de negocio</span></div></div><blockquote>“Sos quien me hizo ver el mundo más allá de lo material. <span class="t-hl">Hiciste que cambiara mi mirada</span>. Me voy muy conforme.”</blockquote><p class="t-aporte">(Trascendió cuestiones de su pasado y de su familia paterna, para empezar a entender su camino.)</p></figure>
       </div>
       <button class="c-btn c-next" aria-label="Siguiente">›</button>
     </div>
-    <p class="c-count"><span class="c-idx">1</span> / 7</p>
+    <p class="c-count"><span class="c-idx">1</span> / 10</p>
   </div>
 </section>
 
-<section class="txt">
+<section class="txt notar">
   <div class="container">
     <div class="tools-box">
-    <h2 class="center tools-h"><b>Qué pasa un jueves a las 19</b></h2>
-    <div class="tools-p"><p class="t-txt" style="margin:0 0 12px!important">Nos encontramos en vivo. Vos traés lo que te está pasando y yo te muestro dónde está el bloqueo que no estás viendo.</p><p class="t-txt" style="margin:0 0 12px!important">Adentro del problema no se ve. Se ve desde afuera.</p><p class="t-txt" style="margin:0 0 12px!important">Cuando lo ves, lo soltás. Y de ahí en adelante se empieza a mover todo lo demás.</p></div>
+    <h2 class="center tools-h"><b>Qué vas a notar</b></h2>
+    <div class="tools-p">
+      <p class="t-sub">En el primer mes</p>
+      <p class="t-txt" style="margin:0 0 18px!important">Empezás a ver todo lo que venís arrastrando y que no habías notado: cargas y energía que te postergan y boicotean, que no reparaste. Allí empieza a aparecer la paz, la libertad, la tranquilidad, la certeza, el sentirte alineado para con vos y empezar a priorizarte, a elegirte.</p>
+      <p class="t-sub">Lo primero que te dicen los demás</p>
+      <p class="t-txt" style="margin:0 0 18px!important">“¿Qué hiciste? Se te ve diferente. ¿Empezaste el gimnasio? ¿Una dieta?” Estás distinto, estás mejor, estás más radiante. <b>Es porque empezó a aparecer tu propia energía vital.</b></p>
+      <p class="t-sub">Después</p>
+      <p class="t-txt" style="margin:0 0 18px!important">La gente te empieza a mirar distinto. Se acercan personas diferentes, empiezan a fluir las ideas, las oportunidades. Aparecen cosas que antes no veías o no aparecían: nuevas posibilidades de negocios, de relaciones, de conexiones, de todo. Te valoran distinto y vos te sentís en otro lugar. Y todo aquello que era tóxico se va alejando solo de tu vida. Sin decir palabra.</p>
+      <p class="t-sub">A los 3 meses</p>
+      <p class="t-txt" style="margin:0 0 18px!important">Te sentís mucho más libre, más liviano, más en paz y más conectado con vos, con tu alma, con tu ser interior. Y todo lo demás se sigue fluyendo y se sigue potenciando. Tus relaciones, tus negocios, tu entorno profesional o laboral, tu vida privada.</p>
+      <p class="t-sub">En 1 año</p>
+      <p class="t-txt" style="margin:0 0 6px!important">Te transformás en una persona completamente nueva, diferente, con otra mirada completa de la vida y con un nuevo entorno y una nueva realidad.</p>
     </div>
-    
+    </div>
   </div>
 </section>
+
 
 <section class="alt tst">
   <div class="container">
@@ -266,24 +289,26 @@ src="https://www.facebook.com/tr?id=4065911757006473&ev=PageView&noscript=1"
     <div class="carousel">
       <button class="c-btn c-prev" aria-label="Anterior">‹</button>
       <div class="c-track">
+      <figure class="t"><div class="t-head"><img src="assets/img/testimonios/viviana.webp" alt="Viviana" width="240" height="240" loading="lazy"><div><strong>Viviana</strong><span>Sector estética</span></div></div><blockquote>“Estaba muy bloqueada con el dinero. <span class="t-hl">Me ayudó a entender y a amigarme con él</span>. No puedo creer lo aprendido. Abre la mente.”</blockquote><p class="t-aporte">(Trascendió creencias y miedos sobre el dinero y sobre su profesión.)</p></figure>
+      <figure class="t"><div class="t-head"><img src="assets/img/testimonios/claudio-emp.webp" alt="Claudio" width="240" height="240" loading="lazy"><div><strong>Claudio</strong><span>Industria avícola · San Rafael</span></div></div><blockquote>“He <span class="t-hl">avanzado un montón</span>, no me imaginaba salir de la operatividad. No me daba cuenta al estar sumergido ahí, y como siempre funcionó así.”</blockquote><p class="t-aporte">(Alcanzó nuevas perspectivas y una nueva mirada sobre su empresa y sus negocios, y sobre su forma de enfrentarlos.)</p></figure>
+      <figure class="t"><div class="t-head"><img src="assets/img/testimonios/federico.webp" alt="Federico" width="240" height="240" loading="lazy"><div><strong>Federico</strong><span>Músico</span></div></div><blockquote>“Mucho aprendizaje. Una de las mentorías en las que <span class="t-hl">más información y transformación obtuve</span>. Me gustaría seguir creciendo.”</blockquote><p class="t-aporte">(Pudo soltar una relación de pareja que no lo representaba y trascendió aspectos relacionados con la economía y el dinero.)</p></figure>
+      <figure class="t"><div class="t-head"><img src="assets/img/testimonios/gustavo.webp" alt="Gustavo" width="240" height="240" loading="lazy"><div><strong>Gustavo</strong><span>Sector gastronómico</span></div></div><blockquote>“Agradecido. Dando mis primeros pasos de emprendedor. Y <span class="t-hl">soltando mi perfeccionismo</span>. Gracias por todo.”</blockquote><p class="t-aporte">(Trascendió sus miedos e inició su proyecto de emprendimiento gastronómico.)</p></figure>
+      <figure class="t"><div class="t-head"><img src="assets/img/testimonios/antonio.webp" alt="Antonio" width="240" height="240" loading="lazy"><div><strong>Antonio</strong><span>Dueño de negocio</span></div></div><blockquote>“Sos quien me hizo ver el mundo más allá de lo material. <span class="t-hl">Hiciste que cambiara mi mirada</span>. Me voy muy conforme.”</blockquote><p class="t-aporte">(Trascendió cuestiones de su pasado y de su familia paterna, para empezar a entender su camino.)</p></figure>
       <figure class="t"><div class="t-head"><img src="assets/img/testimonios/hilda.webp" alt="Hilda" width="240" height="240" loading="lazy"><div><strong>Hilda</strong><span>Participante de mentoría</span></div></div><blockquote>“Me sirvió mucho <span class="t-hl">para salir adelante, para priorizarme</span>. Vivía para los demás. Aliento a que se sumen, para romper miedos.”</blockquote><p class="t-aporte">(Pudo trascender su relación con su ex, que hacía años que la tenía postergada y sufriendo. Finalmente pudo soltar.)</p></figure>
       <figure class="t"><div class="t-head"><img src="assets/img/testimonios/liliana.webp" alt="Liliana" width="240" height="240" loading="lazy"><div><strong>Liliana</strong><span>Sector cafetero</span></div></div><blockquote>“Me llevo mucho aprendizaje. Muchas cosas pude resolver. Logré mucha disciplina: <span class="t-hl">mirarme a mí, mirar para adentro</span>.”</blockquote><p class="t-aporte">(Pudo trascender su relación con su expareja y evolucionar y crecer hacia un emprendimiento personal.)</p></figure>
       <figure class="t"><div class="t-head"><img src="assets/img/testimonios/anael.webp" alt="Anael" width="240" height="240" loading="lazy"><div><strong>Anael</strong><span>Terapeuta holística</span></div></div><blockquote>“<span class="t-hl">Mi maestro y mentor preferido</span>. Muy inteligente, me encanta, me emociona. Tus palabras son muy sabias. Lo recomiendo.”</blockquote><p class="t-aporte">(Trascendió miedos e inseguridades relacionadas con su profesión.)</p></figure>
       <figure class="t"><div class="t-head"><img src="assets/img/testimonios/lucas.webp" alt="Lucas" width="240" height="240" loading="lazy"><div><strong>Lucas</strong><span>Dueño de negocio</span></div></div><blockquote>“Mentoría muy constructiva. <span class="t-hl">Me llevo mucho crecimiento y grandes aprendizajes</span>.”</blockquote><p class="t-aporte">(Pudo soltar una relación de pareja que no lo representaba.)</p></figure>
       <figure class="t"><div class="t-head"><img src="assets/img/testimonios/silvia-empr.webp" alt="Silvia" width="240" height="240" loading="lazy"><div><strong>Silvia</strong><span>Peluquería</span></div></div><blockquote>“Gran aprendizaje. <span class="t-hl">Pude romper cosas y desafiar nuestro subconsciente</span>. Quedé agradecida. Muy recomendable, por supuesto.”</blockquote><p class="t-aporte">(Trascendió a su expareja.)</p></figure>
-      <figure class="t"><div class="t-head"><img src="assets/img/testimonios/raul.webp" alt="Raúl" width="240" height="240" loading="lazy"><div><strong>Raúl</strong><span>Participante de mentoría</span></div></div><blockquote>“Le agradezco, Jorge. Lo que más me ayudó siempre y me movió a <span class="t-hl">resultados claros, pero importantes</span>. ¡Wow! ¡Qué claridad!”</blockquote><p class="t-aporte">(Trascendió su historia familiar y logró avances a nivel de confianza y crecimiento.)</p></figure>
-      <figure class="t"><div class="t-head"><img src="assets/img/testimonios/yesica.svg" alt="Yesica" width="240" height="240" loading="lazy"><div><strong>Yesica</strong><span>Consultoría privada</span></div></div><blockquote>“Gracias a su dedicación y amor incondicional <span class="t-hl">entendí y trascendí un patrón inconsciente</span> que hacía que se repitiese en mi vida una historia tras otra.”</blockquote><p class="t-aporte">(Trascendió un patrón familiar que se repetía constantemente en su vida y bloqueaba su crecimiento y su evolución.)</p></figure>
-      <figure class="t"><div class="t-head"><img src="assets/img/testimonios/marcela.webp" alt="Marcela" width="240" height="240" loading="lazy"><div><strong>Marcela</strong><span>Profesional</span></div></div><blockquote>“<span class="t-hl">Muy revelador, reflexivo</span>. El mentor ha sido un buen líder. Lo recomiendo sin duda, y que lo hagan a tiempo. Muy agradecida.”</blockquote><p class="t-aporte">(Trascendió creencias y miedos puntuales.)</p></figure>
       </div>
       <button class="c-btn c-next" aria-label="Siguiente">›</button>
     </div>
-    <p class="c-count"><span class="c-idx">1</span> / 7</p>
+    <p class="c-count"><span class="c-idx">1</span> / 10</p>
   </div>
 </section>
 
 <section class="txt">
   <div class="container">
-    <div class="tools-p tools-ask-wrap"><h2 class="center" style="margin-bottom:0!important"><b style="font-weight:800;font-size:1.25em;display:inline-block">Este es tu lugar indicado</b></h2><p class="t-ttl2" style="margin:0 0 14px!important">¿O preferís seguir donde estás?</p><p class="tools-choice tools-ask" style="font-size:18px!important;line-height:1.4;margin:20px 0 18px;color:#0F2340!important;-webkit-text-fill-color:#0F2340!important;background:none!important;font-family:Inter,sans-serif!important;font-weight:500!important">Viviendo una vida drenada, contraída, entregando tu energía y tu tiempo a quien no lo valora.</p><p class="tools-choice tools-ask tools-end t-sub">Sumate a la comunidad de Almas Nobles.</p><div class="center" style="margin-top:8px"><a href="#comprar" class="btn btn-lg">Ver los valores de la mentoría →</a></div></div>
+    <div class="tools-p tools-ask-wrap"><h2 class="center" style="margin-bottom:14px!important"><b style="font-weight:800;font-size:1.25em;display:inline-block">Este es tu lugar indicado</b></h2><p class="t-txt" style="margin:0 0 14px!important"><b>Cuándo y cómo:</b> Los jueves a las 19, en vivo, por Meet.</p><p class="t-txt" style="margin:0 0 14px!important"><b>Cuánto dura:</b> Entre 1 hora y 1 hora y media. Si hace falta, la extendemos el tiempo que sea necesario.</p><p class="t-txt" style="margin:0 0 14px!important"><b>Qué hacemos:</b> Preguntas y respuestas. Podés abrir el micrófono e interactuar. No hay límite de personas.</p><p class="t-txt" style="margin:0 0 14px!important"><b>Si no podés estar:</b> Es solo en directo, y la podés ver y escuchar desde donde quieras. No se entrega grabación. No vas a querer perderte ninguna sesión: es parte de tu compromiso y tu responsabilidad.</p><p class="t-txt" style="margin:0 0 14px!important"><b>Qué te llevás:</b> 2 ebooks con todo el material y, muy pronto, un acompañamiento en video para esos ebooks.</p><p class="t-txt" style="margin:0 0 14px!important"><b>Entre sesión y sesión:</b> Trabajás con el material: leés, hacés algunas actividades y después consultás tus dudas en las sesiones.</p><p class="tools-choice tools-ask tools-end t-sub" style="margin-top:22px!important">Sumate a la comunidad de Almas Nobles.</p><div class="center" style="margin-top:8px"><a href="#comprar" class="btn btn-lg">Ver los valores de la mentoría →</a></div></div>
   </div>
 </section>
 
@@ -294,6 +319,9 @@ src="https://www.facebook.com/tr?id=4065911757006473&ev=PageView&noscript=1"
     <div class="carousel">
       <button class="c-btn c-prev" aria-label="Anterior">‹</button>
       <div class="c-track">
+      <figure class="t"><div class="t-head"><img src="assets/img/testimonios/raul.webp" alt="Raúl" width="240" height="240" loading="lazy"><div><strong>Raúl</strong><span>Participante de mentoría</span></div></div><blockquote>“Le agradezco, Jorge. Lo que más me ayudó siempre y me movió a <span class="t-hl">resultados claros, pero importantes</span>. ¡Wow! ¡Qué claridad!”</blockquote><p class="t-aporte">(Trascendió su historia familiar y logró avances a nivel de confianza y crecimiento.)</p></figure>
+      <figure class="t"><div class="t-head"><img src="assets/img/testimonios/yesica.svg" alt="Yesica" width="240" height="240" loading="lazy"><div><strong>Yesica</strong><span>Consultoría privada</span></div></div><blockquote>“Gracias a su dedicación y amor incondicional <span class="t-hl">entendí y trascendí un patrón inconsciente</span> que hacía que se repitiese en mi vida una historia tras otra.”</blockquote><p class="t-aporte">(Trascendió un patrón familiar que se repetía constantemente en su vida y bloqueaba su crecimiento y su evolución.)</p></figure>
+      <figure class="t"><div class="t-head"><img src="assets/img/testimonios/marcela.webp" alt="Marcela" width="240" height="240" loading="lazy"><div><strong>Marcela</strong><span>Profesional</span></div></div><blockquote>“<span class="t-hl">Muy revelador, reflexivo</span>. El mentor ha sido un buen líder. Lo recomiendo sin duda, y que lo hagan a tiempo. Muy agradecida.”</blockquote><p class="t-aporte">(Trascendió creencias y miedos puntuales.)</p></figure>
       <figure class="t"><div class="t-head"><img src="assets/img/testimonios/natalia.webp" alt="Natalia" width="240" height="240" loading="lazy"><div><strong>Natalia</strong><span>Desarrollando su liderazgo</span></div></div><blockquote>“Muy interesante. <span class="t-hl">Buscaba romper estos bloqueos</span>. Lo recomiendo.”</blockquote><p class="t-aporte">(Trascendió creencias y miedos puntuales.)</p></figure>
       <figure class="t"><div class="t-head"><img src="assets/img/testimonios/ramon.webp" alt="Ramón" width="240" height="240" loading="lazy"><div><strong>Ramón</strong><span>Participante de mentoría</span></div></div><blockquote>“Estoy contento. Me pareció muy bueno. <span class="t-hl">Encontré solución</span>. Recomiendo que lo hagan, porque trae soluciones.”</blockquote><p class="t-aporte">(Trascendió sus miedos puntuales.)</p></figure>
       <figure class="t"><div class="t-head"><img src="assets/img/testimonios/silvia-prof.webp" alt="Silvia" width="240" height="240" loading="lazy"><div><strong>Silvia</strong><span>Profesional</span></div></div><blockquote>“Me sirvió mucho. <span class="t-hl">Quedé realmente sorprendida</span>. Lo recomiendo verdaderamente para quien quiera crecer.”</blockquote><p class="t-aporte">(Trascendió creencias y miedos puntuales.)</p></figure>
@@ -304,7 +332,7 @@ src="https://www.facebook.com/tr?id=4065911757006473&ev=PageView&noscript=1"
       </div>
       <button class="c-btn c-next" aria-label="Siguiente">›</button>
     </div>
-    <p class="c-count"><span class="c-idx">1</span> / 7</p>
+    <p class="c-count"><span class="c-idx">1</span> / 10</p>
     <p class="t-note">Testimonios reales de personas que hicieron las mentorías conmigo.</p>
   </div>
 
@@ -322,11 +350,12 @@ src="https://www.facebook.com/tr?id=4065911757006473&ev=PageView&noscript=1"
     <div class="plans-grid">
       <div class="plan plan-main">
         <h3>Mentoría en vivo.</h3>
-        <p class="live-sub" style="text-align:center;margin:-4px 0 16px;font-size:16px"><strong>Todos los jueves 19 horas Argentina.</strong></p>
+        <p class="t-sub proxSesion2" style="text-align:center;margin:-4px 0 16px!important;font-size:19px!important;color:#0F2340!important;-webkit-text-fill-color:#0F2340!important"></p>
         <ul class="cta-list">
           <li class="bonus-li"><span class="bonus-t">Bonus 1</span><b style="text-transform:none;letter-spacing:normal;font-weight:800!important;color:inherit!important">Ebook:</b> Áreas Maestras, con todas las herramientas necesarias para cambiar tu vida, tu economía, tu negocio o profesión, etc. Incluye cuadernillo de práctica descargable.</li>
           <li class="bonus-li"><span class="bonus-t">Bonus 2</span><b style="text-transform:none;letter-spacing:normal;font-weight:800!important;color:inherit!important">Ebook:</b> Cómo convertir tu experiencia en un negocio digital rentable paso a paso, para poder crearlo didácticamente, así empieces de cero.<div class="bonus-items"><span class="bi"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/><path d="M9 8h6"/></svg><span>Armar tu ebook / curso online.</span></span><span class="bi"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.3"/><path d="M16.5 14.2c2.6.2 4.5 2.3 4.5 5.8"/></svg><span>Conectar tu negocio a redes sociales.</span></span><span class="bi"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>Crear tu sitio web.</span></span><span class="bi"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11v3a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1z"/><path d="M15 9.5a4 4 0 0 1 0 5"/><path d="M18 7a7.5 7.5 0 0 1 0 10"/></svg><span>Publicitar tu negocio.</span></span><span class="bi"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18"/><path d="M7 15h3"/></svg><span>Ensamblar pasarelas de pago.</span></span><span class="bi"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg><span>Entre otras cosas…</span></span></div></li>
         </ul>
+        <p class="t-txt" style="margin:18px 0 14px!important;font-size:17px!important;font-weight:400!important;line-height:1.45!important;color:#8A6420!important;-webkit-text-fill-color:#8A6420!important">Pagando el año completo te ahorrás US$ <span id="ahUsd">60</span> (<span id="ahArs">$98.700,00 ARS</span>).<br>El proceso es el mismo, porque se trata de un año de mentoría.</p>
         <div class="opts" id="opciones"><div class="opt"><b class="opt-t">Opción 1</b><span class="opt-usd">US$ 120</span><span class="opt-ars">$197.400,00 ARS</span><span class="opt-acc">acceso por 1 año</span><a href="https://jorgetapellacoach.systeme.io/31ff76f1" class="btn" onclick="typeof fbq==='function'&&fbq('track','InitiateCheckout')">Quiero 1 año</a><p class="opt-pay">Pagá de contado o hasta 6 cuotas sin interés con tarjeta</p></div><div class="opt"><b class="opt-t">Opción 2</b><span class="opt-usd">US$ 45</span><span class="opt-ars">$74.025,00 ARS</span><span class="opt-acc">acceso por 3 meses</span><a href="https://jorgetapellacoach.systeme.io/f850c653-3942d65b" class="btn" onclick="typeof fbq==='function'&&fbq('track','InitiateCheckout')">Quiero 3 meses</a><p class="opt-pay">Pagá de contado o hasta 6 cuotas sin interés con tarjeta</p></div></div>
       </div>
     </div>
@@ -437,5 +466,39 @@ document.addEventListener('visibilitychange',function(){if(document.hidden&&!v.m
 })();
 </script>
 <script>fetch('precios.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){[['1a',0],['3m',1]].forEach(function(x){var e=document.querySelectorAll('.opt-ars')[x[1]],p=d.planes&&d.planes[x[0]];var f=function(n){return '$'+n.toLocaleString('es-AR',{minimumFractionDigits:2,maximumFractionDigits:2})+' ARS'},c=document.querySelectorAll('.tr-ars')[x[1]];if(e&&p&&p.ars){e.textContent=f(p.ars);if(c)c.textContent=f(Math.round(p.ars*90)/100)}})}).catch(function(){})</script>
+<script>(function(){var els=document.querySelectorAll('.proxSesion');if(!els.length&&!document.querySelector('.proxSesion2'))return;
+var f=new Intl.DateTimeFormat('en-US',{timeZone:'America/Argentina/Buenos_Aires',year:'numeric',month:'numeric',day:'numeric',hour:'numeric',hour12:false,weekday:'short'}).formatToParts(new Date()),p={};f.forEach(function(x){p[x.type]=x.value});
+var dow={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[p.weekday],h=parseInt(p.hour,10)%24,d=(4-dow+7)%7;if(d===0&&h>=20)d=7;
+var dt=new Date(Date.UTC(+p.year,+p.month-1,+p.day+d)),m=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+var txt='Próxima sesión en vivo: '+(d===0?'hoy, ':'')+'jueves '+dt.getUTCDate()+' de '+m[dt.getUTCMonth()]+' · 19 hs';els.forEach(function(el){el.textContent=txt});document.querySelectorAll('.proxSesion2').forEach(function(el){el.innerHTML='Próxima sesión en vivo:<br>'+txt.replace('Próxima sesión en vivo: ','').replace(' hs','\u00a0hs')});})();</script>
+<script>/* Arranca con sonido; si el navegador no lo permite (primera visita, iPhone), cae a mudo + botón */
+(function(){var v=document.getElementById('introVideo'),b=document.getElementById('vSound');if(!v||!b)return;
+function mudo(){v.muted=true;v.loop=true;v.controls=false;var q=v.play();if(q&&q.catch)q.catch(function(){});b.style.visibility='';}
+v.muted=false;v.loop=false;var p=v.play();
+if(p&&p.then){p.then(function(){v.controls=true;b.classList.add('off');}).catch(mudo);}else{mudo();}
+})();</script>
+<script>fetch('precios.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){var a=d.planes['3m'],b=d.planes['1a'];if(!a||!b)return;
+var u4=4*a.usd,ah=u4-b.usd,ar=Math.round((4*a.ars-b.ars)*100)/100,$=function(i){return document.getElementById(i)};
+$('ahUsd').textContent=ah;
+$('ahArs').textContent='$'+ar.toLocaleString('es-AR',{minimumFractionDigits:2,maximumFractionDigits:2})+' ARS';}).catch(function(){});</script>
+<script>/* Testimonios: arranca solo al verse, con sonido si el navegador lo permite; si no, mudo + botón (igual que el de arriba) */
+(function(){var v=document.getElementById('tvVideo'),b=document.getElementById('tvSound'),intro=document.getElementById('introVideo');if(!v||!b)return;
+var intentado=false;
+function mudo(){v.muted=true;v.loop=true;v.controls=false;var q=v.play();if(q&&q.catch)q.catch(function(){});b.classList.remove('off');b.style.visibility='';}
+function arrancar(){intentado=true;
+ if(intro&&!intro.muted&&!intro.paused){mudo();return;}   /* si el de arriba esta sonando, no lo pisamos */
+ v.muted=false;v.loop=true;var p=v.play();
+ if(p&&p.then){p.then(function(){v.controls=true;b.classList.add('off');}).catch(mudo);}else{mudo();}}
+b.addEventListener('click',function(){v.currentTime=0;v.muted=false;v.loop=true;v.controls=true;v.play();b.classList.add('off');if(typeof fbq==='function')fbq('trackCustom','VideoTestimoniosSonido');});
+if('IntersectionObserver' in window){new IntersectionObserver(function(e){
+ if(e[0].isIntersecting){if(!intentado)arrancar();else v.play().catch(function(){});}else{v.pause();}},{threshold:.35}).observe(v);}
+else{arrancar();}
+})();</script>
+<script>/* Un solo audio a la vez: si un video suena, el otro se pausa (intro de arriba y testimonios) */
+(function(){var a=document.getElementById('introVideo'),b=document.getElementById('tvVideo');if(!a||!b)return;
+function suena(v){return !v.muted&&!v.paused&&v.volume>0}
+[[a,b],[b,a]].forEach(function(par){var x=par[0],y=par[1];
+ ['play','volumechange'].forEach(function(ev){x.addEventListener(ev,function(){if(suena(x)&&!y.paused)y.pause();});});});
+})();</script>
 </body>
 </html>
