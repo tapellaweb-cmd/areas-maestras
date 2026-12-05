@@ -191,6 +191,7 @@ src="https://www.facebook.com/tr?id=4065911757006473&ev=PageView&noscript=1"
 <style>.gracias{margin:0;padding:34px 16px 46px;text-align:center;font-family:"Playfair Display",Georgia,serif;color:#8A6420}.gracias strong{display:block;font-style:italic;font-weight:600;font-size:clamp(24px,5vw,32px);letter-spacing:.01em}.gracias span{display:block;margin-top:10px;font-style:normal;font-weight:400;font-size:clamp(16px,3.6vw,19px);color:#4A5B78;font-family:Inter,sans-serif}</style>
 <style>.mini-sub{margin:-22px 0 12px;text-align:center;font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:700;font-size:clamp(16px,3.6vw,19px);color:#0F2340;letter-spacing:.02em;opacity:1}</style>
 <style>@media(max-width:640px){.tvframe{width:min(86vw,340px)!important;aspect-ratio:9/16!important;border-radius:22px!important}.tvsound{top:93%!important}}</style>
+<style>.mxwrap{display:flex;flex-direction:column;align-items:center;margin:6px 0 24px}.mxcap{margin:0 0 10px;font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:16px;letter-spacing:.02em;opacity:.85}.mxframe{position:relative;width:min(94vw,720px);aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#111;border:2px solid var(--gold-2);box-shadow:0 14px 36px rgba(0,0,0,.25)}.mxframe video{width:100%;height:100%;object-fit:cover;display:block}.mxsound{position:absolute;left:50%;top:13%;transform:translate(-50%,-50%);z-index:2;border:0;cursor:pointer;background:var(--gold-2);color:#0b0f18;font:800 15px/1 Inter,sans-serif;padding:13px 18px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.35);white-space:nowrap}.mxsound.off{display:none}</style>
 </head>
 <body>
 
@@ -244,6 +245,7 @@ aplicar();if(mq.addEventListener)mq.addEventListener("change",aplicar);else if(m
     <p class="t-sub" style="margin:0 0 8px!important">En la mentoría en vivo:</p>
     <div class="tools-p" style="margin-top:0!important"><p class="t-txt" style="margin:0 0 12px!important">Vos traés lo que te está pasando y yo te muestro qué debés soltar y cómo hacerlo para transformarte en otra persona, en una persona diferente. Que genera cosas diferentes.</p><p class="t-txt" style="margin:0 0 12px!important">Desde adentro, el problema no se ve.</p><p class="t-txt" style="margin:0 0 12px!important">Cuando lo ves, lo soltás y de ahí en adelante todo empieza a fluir.</p><p class="t-txt" style="margin:0 0 12px!important">Nuevas oportunidades, nuevas ideas, nuevas relaciones, nueva energía…</p></div>
     </div>
+    <div class="mxwrap" style="margin-top:30px"><p class="t-sub" style="margin:0 0 12px!important">Un extracto de la mentoría</p><div class="mxframe"><video id="mxVideo" src="assets/video/extracto_mentoria_web.mp4" poster="assets/video/extracto_mentoria_poster.jpg" muted playsinline loop preload="none"></video><button type="button" class="mxsound" id="mxSound" aria-label="Activar sonido" style="visibility:hidden">▶ Tocá para escuchar</button></div></div>
   </div>
 </section>
 
@@ -521,6 +523,16 @@ function alGesto(){var a=activar(intro,'vSound','VideoIntroSonido');if(!a)activa
 var hecho=false;function una(e){if(hecho)return;hecho=true;['click','keydown','touchend'].forEach(function(ev){document.removeEventListener(ev,una,true);});
  alGesto();}   /* en el mismo gesto (iPhone lo exige) */
 ['click','keydown','touchend'].forEach(function(ev){document.addEventListener(ev,una,true);});
+})();</script>
+<script>/* Extracto de la mentoria: arranca solo al verse, mudo + boton para escuchar; pausa al salir de pantalla; un solo audio a la vez */
+(function(){var v=document.getElementById('mxVideo'),b=document.getElementById('mxSound');if(!v||!b)return;
+var otros=function(){return [document.getElementById('introVideo'),document.getElementById('tvVideo')].filter(Boolean)};
+function suena(x){return !x.muted&&!x.paused&&x.volume>0}
+b.style.visibility='';
+b.addEventListener('click',function(){otros().forEach(function(o){o.pause()});v.currentTime=0;v.muted=false;v.controls=true;v.play();b.classList.add('off');if(typeof fbq==='function')fbq('trackCustom','VideoMentoriaSonido');});
+if('IntersectionObserver' in window){new IntersectionObserver(function(e){if(e[0].isIntersecting){v.play().catch(function(){});}else{v.pause();}},{threshold:.4}).observe(v);}
+otros().forEach(function(o){['play','volumechange'].forEach(function(ev){o.addEventListener(ev,function(){if(suena(o)&&!v.paused&&suena(v))v.pause();});});});
+v.addEventListener('play',function(){if(suena(v))otros().forEach(function(o){o.pause()});});
 })();</script>
 </body>
 </html>
