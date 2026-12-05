@@ -496,7 +496,7 @@ $('ahArs').textContent='$'+ar.toLocaleString('es-AR',{minimumFractionDigits:2,ma
 var intentado=false;
 function mudo(){v.muted=true;v.loop=true;v.controls=false;var q=v.play();if(q&&q.catch)q.catch(function(){});b.classList.remove('off');b.style.visibility='';}
 function arrancar(){intentado=true;
- if(intro&&!intro.muted&&!intro.paused){mudo();return;}   /* si el de arriba esta sonando, no lo pisamos */
+ if(intro&&!intro.muted&&(!intro.paused||intro.currentTime>0)){mudo();return;}   /* si el de arriba sonaba o ya lo escucho (aunque haya terminado), este arranca mudo y el sonido lo elige la persona */
  v.muted=false;v.loop=true;var p=v.play();
  if(p&&p.then){p.then(function(){v.controls=true;b.classList.add('off');}).catch(mudo);}else{mudo();}}
 b.addEventListener('click',function(){v.currentTime=0;v.muted=false;v.loop=true;v.controls=true;v.play();b.classList.add('off');if(typeof fbq==='function')fbq('trackCustom','VideoTestimoniosSonido');});
