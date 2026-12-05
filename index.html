@@ -61,7 +61,7 @@ src="https://www.facebook.com/tr?id=4065911757006473&ev=PageView&noscript=1"
 .hero-video .vtag{margin:0 0 10px;text-align:center;font-size:clamp(15px,4vw,18px);letter-spacing:.1em;text-transform:uppercase;color:var(--gold-1);font-weight:600}
 .vframe{position:relative;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#000;border:2px solid var(--gold-2);box-shadow:0 18px 44px rgba(0,0,0,.55)}
 .vframe video{width:100%;height:100%;object-fit:cover;display:block}
-.vsound{position:absolute;left:50%;top:14px;transform:translateX(-50%);z-index:2;border:0;cursor:pointer;background:var(--gold-2);color:#0b0f18;font:800 14px/1 Inter,sans-serif;letter-spacing:.03em;padding:12px 16px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.5);white-space:nowrap;animation:vp 1.8s ease-in-out infinite}
+.vsound{position:absolute;left:50%;top:14px;transform:translateX(-50%);z-index:2;border:0;cursor:pointer;background:var(--gold-2);color:#fff;font:800 14px/1 Inter,sans-serif;letter-spacing:.03em;padding:12px 16px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.5);white-space:nowrap;animation:vp 1.8s ease-in-out infinite}
 .vsound.off{display:none}
 @keyframes vp{50%{transform:translateX(-50%) scale(1.06)}}
 .hero-grid{grid-template-areas:"head" "vid" "eyebrow" "mock" "title" "btn"!important}.hero-grid .hero-text{display:contents!important}.hero-grid .hero-text .eyebrow{grid-area:eyebrow;text-align:center}.hero-grid .hero-text .hero-title{grid-area:title}.hero-grid .hero-text>.btn{grid-area:btn!important;justify-self:center}
@@ -184,14 +184,14 @@ src="https://www.facebook.com/tr?id=4065911757006473&ev=PageView&noscript=1"
 .tvwrap{display:flex;justify-content:center;margin:22px 0 26px}
 .tvframe{position:relative;width:min(94vw,780px);aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#F3F2EF;border:2px solid var(--gold-2);box-shadow:0 18px 44px rgba(0,0,0,.25)}
 .tvframe video{width:100%;height:100%;object-fit:cover;display:block}
-.tvsound{position:absolute;left:50%;top:86%;transform:translate(-50%,-50%);z-index:2;border:0;cursor:pointer;background:var(--gold-2);color:#0b0f18;font:800 16px/1 Inter,sans-serif;padding:14px 20px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.35);white-space:nowrap}
+.tvsound{position:absolute;left:50%;top:86%;transform:translate(-50%,-50%);z-index:2;border:0;cursor:pointer;background:var(--gold-2);color:#fff;font:800 16px/1 Inter,sans-serif;padding:14px 20px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.35);white-space:nowrap}
 .tvsound.off{display:none}
 </style>
 <style>/* la seccion del video de testimonios usa el mismo fondo claro que las demas secciones de testimonios (antes quedaba azul oscuro al quitarle las tarjetas) */section.tst:has(.tvwrap){background:#DCE7F5!important;--text:#0F2340;--text-dim:#4A5B78;--gold-1:#8A6420;--gold-2:#8A6420;--gold-3:#8A6420;--line:rgba(15,35,64,.2);color:#0F2340}</style>
 <style>.gracias{margin:0;padding:34px 16px 46px;text-align:center;font-family:"Playfair Display",Georgia,serif;color:#8A6420}.gracias strong{display:block;font-style:italic;font-weight:600;font-size:clamp(24px,5vw,32px);letter-spacing:.01em}.gracias span{display:block;margin-top:10px;font-style:normal;font-weight:400;font-size:clamp(16px,3.6vw,19px);color:#4A5B78;font-family:Inter,sans-serif}</style>
 <style>.mini-sub{margin:-22px 0 12px;text-align:center;font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:700;font-size:clamp(16px,3.6vw,19px);color:#0F2340;letter-spacing:.02em;opacity:1}</style>
-<style>@media(max-width:640px){.tvframe{width:min(86vw,340px)!important;aspect-ratio:9/16!important;border-radius:22px!important}.tvsound{top:93%!important}}</style>
-<style>.mxwrap{display:flex;flex-direction:column;align-items:center;margin:6px 0 24px}.mxcap{margin:0 0 10px;font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:16px;letter-spacing:.02em;opacity:.85}.mxframe{position:relative;width:min(94vw,720px);aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#111;border:2px solid var(--gold-2);box-shadow:0 14px 36px rgba(0,0,0,.25)}.mxframe video{width:100%;height:100%;object-fit:cover;display:block}.mxsound{position:absolute;left:50%;top:13%;transform:translate(-50%,-50%);z-index:2;border:0;cursor:pointer;background:var(--gold-2);color:#0b0f18;font:800 15px/1 Inter,sans-serif;padding:13px 18px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.35);white-space:nowrap}.mxsound.off{display:none}</style>
+<style>@media(max-width:640px){.tvframe{width:min(92vw,520px)!important;aspect-ratio:1/1!important;border-radius:18px!important}.tvsound{top:auto!important;bottom:2.5%!important;transform:translateX(-50%)!important;font-size:12.5px!important;padding:8px 14px!important}}</style>
+<style>.mxwrap{display:flex;flex-direction:column;align-items:center;margin:6px 0 24px}.mxcap{margin:0 0 10px;font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:16px;letter-spacing:.02em;opacity:.85}.mxframe{position:relative;width:min(94vw,720px);aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#111;border:2px solid var(--gold-2);box-shadow:0 14px 36px rgba(0,0,0,.25)}.mxframe video{width:100%;height:100%;object-fit:cover;display:block}.mxsound{position:absolute;left:50%;bottom:2.5%;transform:translateX(-50%);z-index:2;border:0;cursor:pointer;background:var(--gold-2);color:#fff;font:800 12.5px/1 Inter,sans-serif;padding:8px 14px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.35);white-space:nowrap}@media(min-width:641px){.mxsound{font-size:14px;padding:10px 20px}}.mxsound.off{display:none}@media(max-width:640px){.mxframe{width:min(92vw,520px)!important;aspect-ratio:1/1!important}}</style>
 </head>
 <body>
 
@@ -224,7 +224,7 @@ src="https://www.facebook.com/tr?id=4065911757006473&ev=PageView&noscript=1"
   <div class="container">
     <span class="eyebrow center">Testimonios</span>
     <h2 class="center">Almas Nobles que lograron transformarse</h2>
-    <div class="tvwrap"><div class="tvframe"><video id="tvVideo" data-h="assets/video/testimonios_web_h.mp4" data-v="assets/video/testimonios_web_v.mp4" data-ph="assets/video/testimonios_poster_h.jpg" data-pv="assets/video/testimonios_poster_v.jpg" muted playsinline loop preload="metadata"></video><script>/* celular parado: video vertical; compu/tablet ancha: video horizontal. Se elige al cargar y se vuelve a elegir si cambia el ancho de la ventana (sin perder el punto en que iba). */
+    <div class="tvwrap"><div class="tvframe"><video id="tvVideo" data-h="assets/video/testimonios_web_h.mp4" data-v="assets/video/testimonios_web_sq.mp4" data-ph="assets/video/testimonios_poster_h.jpg" data-pv="assets/video/testimonios_poster_sq.jpg" muted playsinline loop preload="metadata"></video><script>/* celular parado: video vertical; compu/tablet ancha: video horizontal. Se elige al cargar y se vuelve a elegir si cambia el ancho de la ventana (sin perder el punto en que iba). */
 (function(){var v=document.getElementById("tvVideo");if(!v||!window.matchMedia)return;var mq=window.matchMedia("(max-width:640px)");
 function aplicar(){var cel=mq.matches,src=cel?v.dataset.v:v.dataset.h;if(v.getAttribute("src")===src)return;
  var primera=!v.getAttribute("src"),t=v.currentTime||0,seguia=!v.paused&&!primera;
@@ -245,7 +245,7 @@ aplicar();if(mq.addEventListener)mq.addEventListener("change",aplicar);else if(m
     <p class="t-sub" style="margin:0 0 8px!important">En la mentoría en vivo:</p>
     <div class="tools-p" style="margin-top:0!important"><p class="t-txt" style="margin:0 0 12px!important">Vos traés lo que te está pasando y yo te muestro qué debés soltar y cómo hacerlo para transformarte en otra persona, en una persona diferente. Que genera cosas diferentes.</p><p class="t-txt" style="margin:0 0 12px!important">Desde adentro, el problema no se ve.</p><p class="t-txt" style="margin:0 0 12px!important">Cuando lo ves, lo soltás y de ahí en adelante todo empieza a fluir.</p><p class="t-txt" style="margin:0 0 12px!important">Nuevas oportunidades, nuevas ideas, nuevas relaciones, nueva energía…</p></div>
     </div>
-    <div class="mxwrap" style="margin-top:30px"><p class="t-sub" style="margin:0 0 12px!important">Un extracto de la mentoría</p><div class="mxframe"><video id="mxVideo" src="assets/video/extracto_mentoria_web.mp4" poster="assets/video/extracto_mentoria_poster.jpg" muted playsinline loop preload="none"></video><button type="button" class="mxsound" id="mxSound" aria-label="Activar sonido" style="visibility:hidden">▶ Tocá para escuchar</button></div></div>
+    <div class="mxwrap" style="margin-top:30px"><p class="t-sub" style="margin:0 0 12px!important">Un extracto de la mentoría</p><div class="mxframe"><video id="mxVideo" data-h="assets/video/extracto_mentoria_web.mp4" data-sq="assets/video/extracto_mentoria_web_sq.mp4" data-ph="assets/video/extracto_mentoria_poster.jpg" data-psq="assets/video/extracto_mentoria_poster_sq.jpg" src="assets/video/extracto_mentoria_web.mp4" poster="assets/video/extracto_mentoria_poster.jpg" muted playsinline loop preload="none"></video><button type="button" class="mxsound" id="mxSound" aria-label="Activar sonido" style="visibility:hidden">▶ Tocá para escuchar</button></div></div>
   </div>
 </section>
 
@@ -524,6 +524,12 @@ var hecho=false;function una(e){if(hecho)return;hecho=true;['click','keydown','t
  alGesto();}   /* en el mismo gesto (iPhone lo exige) */
 ['click','keydown','touchend'].forEach(function(ev){document.addEventListener(ev,una,true);});
 })();</script>
+<script>/* Extracto: celular parado = version cuadrada (1:1); compu/tablet ancha = horizontal. Se reelige si cambia el ancho, sin perder el punto. */
+(function(){var v=document.getElementById('mxVideo');if(!v||!window.matchMedia)return;var mq=window.matchMedia("(max-width:640px)");
+function aplicar(){var sq=mq.matches,src=sq?v.getAttribute('data-sq'):v.getAttribute('data-h'),ph=sq?v.getAttribute('data-psq'):v.getAttribute('data-ph');if(v.getAttribute('src')===src)return;
+var t=v.currentTime||0,pausado=v.paused;v.setAttribute('poster',ph);v.setAttribute('src',src);
+if(t>0){v.addEventListener('loadedmetadata',function f(){v.removeEventListener('loadedmetadata',f);try{v.currentTime=t}catch(e){}if(!pausado){var q=v.play();if(q&&q.catch)q.catch(function(){});}});v.load();}}
+aplicar();if(mq.addEventListener)mq.addEventListener("change",aplicar);else if(mq.addListener)mq.addListener(aplicar);})();</script>
 <script>/* Extracto de la mentoria: arranca solo al verse, mudo + boton para escuchar; pausa al salir de pantalla; un solo audio a la vez */
 (function(){var v=document.getElementById('mxVideo'),b=document.getElementById('mxSound');if(!v||!b)return;
 var otros=function(){return [document.getElementById('introVideo'),document.getElementById('tvVideo')].filter(Boolean)};
