@@ -1,7 +1,7 @@
 name: Precios en dolares
 on:
   schedule:
-    - cron: "0 13 * * *"   # 10:00 hora argentina
+    - cron: "17 13 * * *"   # 10:00 hora argentina
   workflow_dispatch:
 permissions:
   contents: write
