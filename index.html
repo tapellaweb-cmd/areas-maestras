@@ -180,6 +180,16 @@ src="https://www.facebook.com/tr?id=4065911757006473&ev=PageView&noscript=1"
 .vsound.off{display:none!important}
 .notar .t-sub{margin:0 0 6px!important}
 </style>
+<style id="ajustes-visuales">.cta-fija{display:none}@media(max-width:700px){.cta-fija{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;text-align:center;padding:14px 16px;border-radius:999px;background:linear-gradient(180deg,#D9B04F,#B8892F);color:#1a1205;font:800 16px/1 Inter,sans-serif;text-decoration:none;box-shadow:0 8px 22px rgba(0,0,0,.3);transition:opacity .25s,transform .25s}.cta-fija.oculta{opacity:0;transform:translateY(20px);pointer-events:none}}.carousel .c-btn{display:flex!important;align-items:center;justify-content:center;position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:44px;height:44px;border-radius:50%;border:1px solid var(--gold-2);background:#fff;color:#8A6420;font-size:26px;line-height:1;cursor:pointer;box-shadow:0 4px 12px rgba(15,35,64,.18)}.carousel .c-prev{left:0}.carousel .c-next{right:0}.carousel{padding:0 54px}@media(max-width:700px){.carousel{padding:0 0 58px}.carousel .c-btn{top:auto;bottom:0;transform:none;width:46px;height:46px}.carousel .c-prev{left:calc(50% - 56px)}.carousel .c-next{right:calc(50% - 56px)}}.yo-film-h{display:none}@media(max-width:700px){.yo{flex-direction:column!important}.yo-film-v{display:none}.yo-film-h{display:block!important;flex:none!important;width:100%!important;max-width:420px!important;align-self:center!important;height:auto!important}}.yo-film{flex:0 0 150px;width:150px;height:auto;border-radius:6px;box-shadow:0 12px 30px rgba(15,35,64,.28)}@media(max-width:700px){.yo-film{flex-basis:auto;width:110px;align-self:flex-start}}.yo-fotos{display:flex;gap:16px;justify-content:center;align-items:stretch;max-width:760px;margin:6px auto 26px}.yo-fotos img{height:auto;width:auto;max-width:100%;max-height:340px;object-fit:cover;border-radius:14px;border:3px solid #C9A24B;box-shadow:0 10px 26px rgba(15,35,64,.2)}@media(max-width:700px){.yo-fotos{gap:8px}.yo-fotos img{height:auto;width:auto;max-width:48%;max-height:230px}}
+/* 1: "Yo tambien estuve ahi" con foto y texto alineado a la izquierda */
+.yo{display:flex;gap:34px;align-items:center;max-width:960px;margin:0 auto 22px;text-align:left}
+.yo-ph{flex:0 0 230px;width:230px;height:230px;border-radius:50%;object-fit:cover;border:5px solid #C9A24B;box-shadow:0 12px 30px rgba(15,35,64,.22)}
+.yo-t{flex:1}
+.yo .t-txt{text-align:left!important;font-size:19px!important;line-height:1.55!important}
+@media(max-width:700px){.yo{flex-direction:row;align-items:flex-start;gap:14px;text-align:left}.yo-ph{flex-basis:auto;width:170px;height:170px}.yo .t-txt{font-size:18px!important}}
+/* 2: video de testimonios mas grande; el boton de sonido va a la esquina para no tapar nombre ni frase (solo compu) */
+@media(min-width:641px){.tvframe{width:min(94vw,960px)!important}.tvsound{left:auto!important;right:18px!important;top:auto!important;bottom:16px!important;transform:none!important;font-size:14px!important;padding:10px 16px!important}}
+</style>
 <style id="borrador-testimonios">
 .tvwrap{display:flex;justify-content:center;margin:22px 0 26px}
 .tvframe{position:relative;width:min(94vw,780px);aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#F3F2EF;border:2px solid var(--gold-2);box-shadow:0 18px 44px rgba(0,0,0,.25)}
@@ -218,7 +228,7 @@ src="https://www.facebook.com/tr?id=4065911757006473&ev=PageView&noscript=1"
   </div>
 </header>
 
-<section class="txt escena"><div class="container" style="text-align:center"><div style="text-align:center;margin:26px 0 22px;color:#0F2340;font-family:Inter,sans-serif"><h2 class="center"><b style="font-weight:800;font-size:1.25em;display:inline-block">Yo también estuve ahí.</b></h2><div style="margin:0 0 18px"><p class="t-txt" style="margin:0 0 12px!important">Estuve coordinando mi gimnasio desde el 2000, pero con el tiempo empecé a desilusionarme y a desconectarme de mi pasión. Si bien seguí cambiando muchas vidas, me sentía drenado porque a la mayoría no le interesaba.</p><p class="t-txt" style="margin:0 0 12px!important">En el 2010 empecé con formaciones y prácticas de coaching y mentoría, conjuntamente con otras disciplinas espirituales, buscando respuestas.</p><p class="t-txt" style="margin:0 0 12px!important">Me llevó tiempo entender que el problema no estaba allí, sino en mí. Y eso me hizo dudar de seguir adelante.</p><p class="t-txt" style="margin:0 0 12px!important">A fines del 2020 decidí cerrar definitivamente el gimnasio y volcarme 100% a mis clientes de coaching y mentoría. Allí empecé a reconectar conmigo mismo nuevamente y todo empezó a fluir.</p><p class="t-txt" style="margin:0 0 12px!important">Fue un gran aprendizaje.</p></div><p class="t-sub">Con más de 20 años de experiencia, cientos de almas nobles transformadas y más de 21.000 euros invertidos en:</p><p class="t-txt" style="margin-top:12px!important">Certificaciones internacionales y formación con mentores internacionales:</p><div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:2px;margin:6px 0 12px"><span style="display:inline-block;border:1px solid #0F2340;border-radius:999px;padding:2px 10px;margin:3px;font-size:14px;font-weight:400;color:#0F2340;font-family:Inter,sans-serif">AACOP</span><span style="display:inline-block;border:1px solid #0F2340;border-radius:999px;padding:2px 10px;margin:3px;font-size:14px;font-weight:400;color:#0F2340;font-family:Inter,sans-serif">FICOP</span><span style="display:inline-block;border:1px solid #0F2340;border-radius:999px;padding:2px 10px;margin:3px;font-size:14px;font-weight:400;color:#0F2340;font-family:Inter,sans-serif">GCF</span><span style="display:inline-block;border:1px solid #0F2340;border-radius:999px;padding:2px 10px;margin:3px;font-size:14px;font-weight:400;color:#0F2340;font-family:Inter,sans-serif">ICF</span></div></div></div></section>
+<section class="txt escena"><div class="container" style="text-align:center"><div style="text-align:center;margin:26px 0 22px;color:#0F2340;font-family:Inter,sans-serif"><h2 class="center"><b style="font-weight:800;font-size:1.25em;display:inline-block">Yo también estuve ahí.</b></h2><div class="yo"><img class="yo-film yo-film-v" src="assets/img/pelicula.png" alt="Jorge Tapella a lo largo de los años en su gimnasio" width="464" height="1620" loading="lazy"><img class="yo-film yo-film-h" src="assets/img/pelicula-h.png" alt="Jorge Tapella a lo largo de los años en su gimnasio" width="1494" height="464" loading="lazy"><div class="yo-t"><p class="t-txt" style="margin:0 0 12px!important">Estuve coordinando mi gimnasio desde el 2000, pero con el tiempo empecé a desilusionarme y a desconectarme de mi pasión. Si bien seguí cambiando muchas vidas, me sentía drenado porque a la mayoría no le interesaba.</p><p class="t-txt" style="margin:0 0 12px!important">En el 2010 empecé con formaciones y prácticas de coaching y mentoría, conjuntamente con otras disciplinas espirituales, buscando respuestas.</p><p class="t-txt" style="margin:0 0 12px!important">Me llevó tiempo entender que el problema no estaba allí, sino en mí. Y eso me hizo dudar de seguir adelante.</p><p class="t-txt" style="margin:0 0 12px!important">A fines del 2020 decidí cerrar definitivamente el gimnasio y volcarme 100% a mis clientes de coaching y mentoría. Allí empecé a reconectar conmigo mismo nuevamente y todo empezó a fluir.</p><p class="t-txt" style="margin:0 0 12px!important">Fue un gran aprendizaje.</p></div></div><p class="t-sub">Con más de 20 años de experiencia, cientos de almas nobles transformadas y más de 21.000 euros invertidos en:</p><p class="t-txt" style="margin-top:12px!important">Certificaciones internacionales y formación con mentores internacionales:</p><div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:2px;margin:6px 0 12px"><span style="display:inline-block;border:1px solid #0F2340;border-radius:999px;padding:2px 10px;margin:3px;font-size:14px;font-weight:400;color:#0F2340;font-family:Inter,sans-serif">AACOP</span><span style="display:inline-block;border:1px solid #0F2340;border-radius:999px;padding:2px 10px;margin:3px;font-size:14px;font-weight:400;color:#0F2340;font-family:Inter,sans-serif">FICOP</span><span style="display:inline-block;border:1px solid #0F2340;border-radius:999px;padding:2px 10px;margin:3px;font-size:14px;font-weight:400;color:#0F2340;font-family:Inter,sans-serif">GCF</span><span style="display:inline-block;border:1px solid #0F2340;border-radius:999px;padding:2px 10px;margin:3px;font-size:14px;font-weight:400;color:#0F2340;font-family:Inter,sans-serif">ICF</span></div></div></div></section>
 
 <section class="t-inter tst">
   <div class="container">
@@ -252,7 +262,7 @@ aplicar();if(mq.addEventListener)mq.addEventListener("change",aplicar);else if(m
 <section class="t-inter tst">
   <div class="container">
     <span class="eyebrow center">Testimonios</span>
-    <h2 class="center">Almas Nobles que lograron transformarse</h2>
+    <h2 class="center">Almas Nobles, en sus propias palabras</h2>
     <div class="carousel">
       <button class="c-btn c-prev" aria-label="Anterior">‹</button>
       <div class="c-track">
@@ -297,7 +307,7 @@ aplicar();if(mq.addEventListener)mq.addEventListener("change",aplicar);else if(m
 <section class="alt tst">
   <div class="container">
     <span class="eyebrow center">Testimonios</span>
-    <h2 class="center">Almas Nobles que lograron transformarse</h2>
+    <h2 class="center">Más historias de Almas Nobles</h2>
     <div class="carousel">
       <button class="c-btn c-prev" aria-label="Anterior">‹</button>
       <div class="c-track">
@@ -327,7 +337,7 @@ aplicar();if(mq.addEventListener)mq.addEventListener("change",aplicar);else if(m
 <section class="t-inter tst">
   <div class="container">
     <span class="eyebrow center">Testimonios</span>
-    <h2 class="center">Almas Nobles que lograron transformarse</h2>
+    <h2 class="center">Historias reales de transformación</h2>
     <div class="carousel">
       <button class="c-btn c-prev" aria-label="Anterior">‹</button>
       <div class="c-track">
@@ -386,7 +396,7 @@ aplicar();if(mq.addEventListener)mq.addEventListener("change",aplicar);else if(m
 <section class="t-inter tst">
   <div class="container">
     <span class="eyebrow center">Testimonios</span>
-    <h2 class="center">Almas Nobles que lograron transformarse</h2>
+    <h2 class="center">Cada historia es distinta</h2>
     <div class="carousel">
       <button class="c-btn c-prev" aria-label="Anterior">‹</button>
       <div class="c-track">
@@ -543,5 +553,5 @@ if('IntersectionObserver' in window){new IntersectionObserver(function(e){if(e[0
 otros().forEach(function(o){['play','volumechange'].forEach(function(ev){o.addEventListener(ev,function(){if(suena(o)&&!v.paused&&suena(v))v.pause();});});});
 v.addEventListener('play',function(){if(suena(v))otros().forEach(function(o){o.pause()});});
 })();</script>
-</body>
+<a href="#comprar" class="cta-fija" id="ctaFija">Ver los valores de la mentoría →</a><script>(function(){var b=document.getElementById("ctaFija"),c=document.getElementById("comprar");if(!b)return;function f(){var y=window.scrollY,h=window.innerHeight,r=c?c.getBoundingClientRect():null,enC=r&&r.top<h&&r.bottom>0;b.classList.toggle("oculta",y<h*0.9||enC)}addEventListener("scroll",f,{passive:true});f()})()</script></body>
 </html>
