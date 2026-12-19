@@ -263,8 +263,44 @@ html body section.notar .t-sub{margin-top:14px!important}
 <style id="botones-sombra">html body .btn.btn,html body #opciones>.opt .btn,html body header.hero #vBoton,html body .vsound,html body .mxsound,html body .tvsound,html body .carousel .c-btn{box-shadow:0 8px 16px rgba(15,35,64,.38),0 2px 4px rgba(15,35,64,.3)!important;border:1px solid #8A6420!important}</style>
 <style id="ocurrir-aire">@media(max-width:700px){html body section.notar .flujo{margin-top:30px!important}}</style>
 <style id="transferencia-oro">html body :is(#comprar,#pagotr) .pay-alt.pay-alt{background:linear-gradient(180deg,#FDF3D2,#F6E4A8)!important;border:2px solid #C9A24D!important}@media(max-width:700px){html body :is(#comprar,#pagotr) .pay-alt.pay-alt{margin-left:-14px!important;margin-right:-14px!important;width:calc(100% + 28px)!important;max-width:none!important;box-sizing:border-box!important}}</style>
-<style id="tr-lineas">html body .pay-alt .pay-txt p.tr-linea{text-align:center!important;font-size:min(15.5px,3.8vw)!important;white-space:nowrap;line-height:1.4!important}html body .pay-alt .tr-linea b{display:inline}</style>
+<style id="tr-lineas">html body .pay-alt .pay-txt{display:grid!important;grid-template-columns:1fr 1fr;gap:8px}html body .pay-alt .pay-txt p.tr-linea{text-align:center!important;font-size:min(15.5px,3.8vw)!important;line-height:1.35!important;margin:0!important;white-space:nowrap}html body .pay-alt .tr-linea b{display:inline}html body .pay-alt p.pay-data{display:grid!important;grid-template-columns:1fr 1fr;gap:4px 8px;text-align:center!important;margin:10px 0!important}html body .pay-alt .pay-data .tr-tit{grid-column:1/-1;font-size:12.5px!important}</style>
 <style id="tst-fotos">html body section.tst .carousel figure.t .t-head>div{flex:0 1 180px!important;min-width:0!important}</style>
+<style id="opciones-compactas">
+html body #comprar #opciones .opt{display:grid!important;grid-template-columns:auto auto!important;justify-content:center!important;align-content:start;align-items:center;column-gap:16px!important;row-gap:4px!important;padding:12px 10px 10px!important;min-height:0!important}
+html body #comprar #opciones .opt>*{grid-column:1/-1;justify-self:center;margin:0!important}
+html body #comprar #opciones .opt>.opt-plan{grid-column:1;grid-row:1/span 2;justify-self:end;margin:0!important}
+html body #comprar #opciones .opt>.opt-usd{grid-column:2;grid-row:1;justify-self:start;line-height:1.1!important}
+html body #comprar #opciones .opt>.opt-ars{grid-column:2;grid-row:2;justify-self:start;font-size:15px!important;line-height:1.2!important}
+html body #comprar #opciones .opt>.btn{justify-self:stretch;margin-top:4px!important}
+@media(min-width:701px){html body #comprar #opciones .opt{column-gap:10px!important}html body #comprar #opciones .opt>.opt-plan{font-size:23px!important;letter-spacing:.02em!important}html body #comprar #opciones .opt>.opt-usd{font-size:28px!important}html body #comprar #opciones .opt>.opt-ars{font-size:13px!important}}
+</style>
+<style id="compacto-2col">
+html body #comprar #opciones{align-items:start!important}
+html body #comprar #opciones .opt{align-self:start!important}
+@media(min-width:701px){html body #comprar #opciones .opt .opt-cuota{display:block!important;text-align:center}html body #comprar #opciones .opt .opt-cuota b{display:inline!important}html body #comprar #opciones .opt .opt-cuota i{display:block!important}}
+html body .pay-alt .pay-txt p.tr-linea b{display:inline;font-weight:800!important;color:#0F2340!important;-webkit-text-fill-color:#0F2340!important}
+@media(max-width:700px){
+html body .pay-alt.pay-alt{padding:12px 8px!important}
+html body .pay-alt h3{font-size:min(25px,6.4vw)!important;line-height:1.2!important;text-wrap:balance;margin:0 0 8px!important}
+html body .pay-alt .pay-txt p.tr-linea{font-size:min(14px,3.5vw)!important}
+html body .pay-alt p.pay-data{margin:8px 0!important;line-height:1.3!important}
+html body .pay-alt .btn{font-size:14px!important;padding-left:6px!important;padding-right:6px!important;margin-top:0!important}
+}
+</style>
+<style id="botones-iguales">@media(max-width:700px){html body :is(a.btn,button.btn){width:230px!important;min-width:0!important;max-width:100%!important;height:56px!important;min-height:0!important;padding:0 6px!important;display:flex!important;align-items:center!important;justify-content:center!important;margin-left:auto!important;margin-right:auto!important;box-sizing:border-box!important;font-size:17px!important;line-height:1.2!important}html body #comprar #opciones .opt>a.btn{justify-self:center!important;width:230px!important;max-width:none!important}}</style>
+<style id="botones-compu">@media(min-width:701px){html body #comprar #opciones .opt>a.btn{width:210px!important;justify-self:center!important}}</style>
+<style id="transferencia-compu">@media(min-width:701px){
+html body :is(#comprar,#pagotr) .pay-alt.pay-alt{display:flex!important;flex-direction:column!important;align-items:center!important;text-align:center!important;padding:16px!important}
+html body :is(#comprar,#pagotr) .pay-alt.pay-alt>*{margin-left:auto!important;margin-right:auto!important}
+html body :is(#comprar,#pagotr) .pay-alt.pay-alt .pay-txt{width:100%;max-width:560px!important;margin-top:4px!important}
+html body :is(#comprar,#pagotr) .pay-alt.pay-alt p.pay-data{display:block!important;width:100%;margin:12px auto!important;line-height:1.6!important}
+html body :is(#comprar,#pagotr) .pay-alt.pay-alt .pay-data span{display:block}
+html body :is(#comprar,#pagotr) .pay-alt.pay-alt .pay-data br{display:none}
+html body :is(#comprar,#pagotr) .pay-alt.pay-alt .pay-data span b::before{content:" "}
+}</style>
+<style id="consulta-linea">@media(max-width:700px){html body #comprar a[href*="tengo%20una%20consulta"]{display:block!important;white-space:nowrap}}</style>
+<style id="transferencia-letra">html body :is(#comprar,#pagotr) .pay-alt.pay-alt .pay-txt p.tr-linea,html body :is(#comprar,#pagotr) .pay-alt.pay-alt .pay-txt p.tr-linea :is(b,span),html body :is(#comprar,#pagotr) .pay-alt.pay-alt p.pay-data span:not(.tr-tit),html body :is(#comprar,#pagotr) .pay-alt.pay-alt p.pay-data span:not(.tr-tit) b{font-size:16px!important;line-height:1.4!important}@media(max-width:700px){html body :is(#comprar,#pagotr) .pay-alt.pay-alt .pay-txt p.tr-linea,html body :is(#comprar,#pagotr) .pay-alt.pay-alt .pay-txt p.tr-linea :is(b,span),html body :is(#comprar,#pagotr) .pay-alt.pay-alt p.pay-data span:not(.tr-tit),html body :is(#comprar,#pagotr) .pay-alt.pay-alt p.pay-data span:not(.tr-tit) b{font-size:min(14px,3.6vw)!important}}</style>
+<style id="transferencia-uniforme">html body :is(#comprar,#pagotr) .pay-alt.pay-alt p.pay-data span:not(.tr-tit){font-weight:800!important;margin:0}html body :is(#comprar,#pagotr) .pay-alt.pay-alt p.pay-data span:not(.tr-tit) b{font-weight:400!important}</style>
 </head>
 <body>
 
@@ -405,9 +441,9 @@ aplicar();if(mq.addEventListener)mq.addEventListener("change",aplicar);else if(m
     
     <div class="pay-alt">
       <h3>Pagá por transferencia y ahorrá 10%</h3>
-      <div class="pay-txt"><p class="tr-linea"><b>Por un año:</b> US$ 108 o <span class="tr-ars">$177.660,00 ARS</span></p><p class="tr-linea"><b>Por 3 meses:</b> US$ 40,50 o <span class="tr-ars">$66.622,50 ARS</span></p></div>
-      <p class="pay-data"><b>$</b> Alias <b>jorgetapella</b><br><b>US$</b> Alias <b>jorgetapella.usd</b><br>Titular: Jorge Tapella · Brubank</p>
-      <a href="https://wa.me/5492494549463?text=Hola%20Jorge%2C%20te%20env%C3%ADo%20el%20comprobante%20de%20mi%20transferencia" class="btn" target="_blank" rel="noopener">Enviar comprobante por WhatsApp →</a>
+      <div class="pay-txt"><p class="tr-linea"><b>Por un año:</b><br>US$ 108<br><span class="tr-ars">$177.660,00 ARS</span></p><p class="tr-linea"><b>Por 3 meses:</b><br>US$ 40,50<br><span class="tr-ars">$66.622,50 ARS</span></p></div>
+      <p class="pay-data"><span>Alias en pesos:<br><b>jorgetapella</b></span><span>Alias en dólares:<br><b>jorgetapella.usd</b></span><span class="tr-tit">Titular: Jorge Tapella · Brubank</span></p>
+      <a href="https://wa.me/5492494549463?text=Hola%20Jorge%2C%20te%20env%C3%ADo%20el%20comprobante%20de%20mi%20transferencia" class="btn" target="_blank" rel="noopener">Notificar vía WhatsApp →</a>
     </div>
     <p class="secure">Pago 100% seguro</p>
   </div>
