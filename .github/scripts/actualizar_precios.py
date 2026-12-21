@@ -10,7 +10,9 @@ UMBRAL = 0.01  # no cambia el precio si el dólar se movió menos de 1%
 PLANES = {
     "3m": {"usd": 45, "nombre": "Mentoría 3 meses + 2 ebooks", "desc": "Mentoria 3 meses AM", "producto": 3457837},
     "1a": {"usd": 120, "nombre": "Mentoría 1 año + 2 ebooks", "desc": "Mentoria 12 meses AM", "producto": 3503558},
+    "i3m": {"usd": 1800, "nombre": "Mentoría individual 3 meses", "desc": "Mentoria individual 3m", "producto": 3527824},
 }
+TOPE_MP = 4_000_000  # Mercado Pago en Systeme no acepta pagos únicos mayores
 JSON_PATH = os.path.join(os.path.dirname(__file__), "..", "..", "precios.json")
 KEY = os.environ.get("SYSTEME_API_KEY")
 
@@ -46,6 +48,9 @@ def main():
         cambio = abs(ars - viejo) / viejo
         print(f"{k}: US${p['usd']} x {tasa} = ${money(ars)} (aplicado ${money(viejo)}, {cambio:.2%})")
         if cambio < UMBRAL and "--forzar" not in sys.argv:
+            continue
+        if ars > TOPE_MP:
+            print(f"  SUPERA el tope de Mercado Pago (${money(TOPE_MP)}): no se cambia")
             continue
         if not KEY or not p["producto"]:
             print("  simulacro: no se cambia nada en Systeme")
