@@ -449,6 +449,7 @@ aplicar();if(mq.addEventListener)mq.addEventListener("change",aplicar);else if(m
       <a href="https://wa.me/5492494549463?text=Hola%20Jorge%2C%20te%20env%C3%ADo%20el%20comprobante%20de%20mi%20transferencia" class="btn" target="_blank" rel="noopener">Notificar vía WhatsApp →</a>
     </div>
     <p class="secure">Pago 100% seguro</p>
+    <div style="margin:34px 0 0;text-align:center"><p style="margin:0 0 12px;font-size:16px;color:#0F2340;font-weight:600">Accedé a la información sobre la mentoría individual</p><a href="https://mentoria-individual.jorgetapella.com.ar/" class="btn btn-ind" target="_blank" rel="noopener" style="background:linear-gradient(180deg,#1B3A63,#0F2340 60%,#081527)!important;color:#E8D299!important;-webkit-text-fill-color:#E8D299!important;box-shadow:0 4px 12px rgba(15,35,64,.35);border:1px solid #D8AE56">Mentoría individual&nbsp;→</a></div>
   </div>
 </section>
 
@@ -508,6 +509,7 @@ aplicar();if(mq.addEventListener)mq.addEventListener("change",aplicar);else if(m
     var h=a.getAttribute('href')||'';
     if(h==='#comprar'||h==='#opciones')ev('ClicBotonVerPrecio');
     if(h.indexOf('wa.me')>-1)ev('ClicWhatsApp');
+    if(h.indexOf('mentoria-individual')>-1)ev('ClicMentoriaIndividual');
     if(h.indexOf('whatsapp.com/channel')>-1)ev('ClicCanalWhatsApp');
     if(h.indexOf('chat.whatsapp.com')>-1)ev('ClicGrupoWhatsApp');
   });
