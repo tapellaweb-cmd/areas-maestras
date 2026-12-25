@@ -529,6 +529,8 @@ var played=false;
 b.addEventListener('click',function(){v.currentTime=0;v.loop=false;v.muted=false;v.play();b.classList.add('off');
  if(typeof fbq==='function')fbq('trackCustom','VideoIntroSonido');});
 v.addEventListener('play',function(){if(!played){played=true;if(typeof fbq==='function')fbq('trackCustom','VideoIntroPlay');}});
+/* hasta donde miran el video: mitad, tres cuartos y completo (95%, porque mudo se repite en bucle) */
+var marcas={VideoIntro50:.5,VideoIntro75:.75,VideoIntroCompleto:.95};v.addEventListener('timeupdate',function(){if(!v.duration)return;var p=v.currentTime/v.duration;for(var n in marcas){if(p>=marcas[n]){delete marcas[n];if(typeof fbq==='function')fbq('trackCustom',n);}}});
 v.addEventListener('click',function(){if(!v.muted){v.paused?v.play():v.pause();}});
 if('IntersectionObserver' in window){new IntersectionObserver(function(e){if(!v.muted&&!e[0].isIntersecting)v.pause();},{threshold:.2}).observe(v);}
 document.addEventListener('visibilitychange',function(){if(document.hidden&&!v.muted)v.pause();});
