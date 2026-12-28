@@ -11,6 +11,7 @@ PLANES = {
     "3m": {"usd": 45, "nombre": "Mentoría 3 meses + 2 ebooks", "desc": "Mentoria 3 meses AM", "producto": 3457837},
     "1a": {"usd": 120, "nombre": "Mentoría 1 año + 2 ebooks", "desc": "Mentoria 12 meses AM", "producto": 3503558},
     "i3m": {"usd": 1800, "nombre": "Mentoría individual 3 meses", "desc": "Mentoria individual 3m", "producto": 3527824},
+    "i1m": {"usd": 800, "nombre": "Mentoría individual 1 mes", "desc": "Mentoria individual 1m", "producto": 3536709},
 }
 TOPE_MP = 4_000_000  # Mercado Pago en Systeme no acepta pagos únicos mayores
 JSON_PATH = os.path.join(os.path.dirname(__file__), "..", "..", "precios.json")
