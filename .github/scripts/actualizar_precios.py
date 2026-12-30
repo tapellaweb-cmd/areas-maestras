@@ -8,8 +8,8 @@ import json, os, sys, urllib.request, datetime
 API = "https://api.systeme.io/api"
 UMBRAL = 0.01  # no cambia el precio si el dólar se movió menos de 1%
 PLANES = {
-    "3m": {"usd": 45, "nombre": "Mentoría 3 meses + 2 ebooks", "desc": "Mentoria 3 meses AM", "producto": 3457837},
-    "1a": {"usd": 120, "nombre": "Mentoría 1 año + 2 ebooks", "desc": "Mentoria 12 meses AM", "producto": 3503558},
+    "3m": {"usd": 45, "nombre": "Mentoría 3 meses + curso + ebook", "desc": "Mentoria 3 meses AM", "producto": 3457837},
+    "1a": {"usd": 120, "nombre": "Mentoría 1 año + curso + ebook", "desc": "Mentoria 12 meses AM", "producto": 3503558},
     "i3m": {"usd": 1800, "nombre": "Mentoría individual 3 meses", "desc": "Mentoria individual 3m", "producto": 3527824},
     "i1m": {"usd": 800, "nombre": "Mentoría individual 1 mes", "desc": "Mentoria individual 1m", "producto": 3536709},
 }
